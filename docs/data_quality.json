@@ -1,0 +1,1354 @@
+{
+  "provenance": {
+    "kind": "new read-only descriptive checks",
+    "training_or_notebook_executed": false,
+    "reader": "hyparquet 1.26.2",
+    "reader_unpacked_bytes": 223040,
+    "source_files": [
+      "data/inputs/baseline/data/optuna_selection/metadata.parquet",
+      "data/inputs/baseline/data/optuna_selection/features.parquet"
+    ],
+    "source_scope": "Frozen 109-column matrix, not raw 32-column EDA catalog",
+    "missing_value_note": "Parquet null represents missing data. Some dataframe readers convert it to NaN; zero stored numeric NaN does not imply complete data."
+  },
+  "dimensions": {
+    "metadata_rows": 78378,
+    "metadata_columns": 10,
+    "feature_rows": 78378,
+    "feature_columns": 109
+  },
+  "identity": {
+    "metadata_unique_index": 78378,
+    "features_unique_index": 78378,
+    "unique_groups": 78378,
+    "index_order_equal": true,
+    "groups_null": 0,
+    "labels": [
+      0,
+      1
+    ]
+  },
+  "splits": {
+    "train B": {
+      "N": 9298,
+      "class0": 2478,
+      "class1": 6820,
+      "flagged": 0,
+      "hard_bogus": 0
+    },
+    "train A": {
+      "N": 27894,
+      "class0": 7432,
+      "class1": 20462,
+      "flagged": 0,
+      "hard_bogus": 0
+    },
+    "train D": {
+      "N": 4650,
+      "class0": 1239,
+      "class1": 3411,
+      "flagged": 0,
+      "hard_bogus": 0
+    },
+    "train C": {
+      "N": 4649,
+      "class0": 1239,
+      "class1": 3410,
+      "flagged": 0,
+      "hard_bogus": 0
+    },
+    "validation clean": {
+      "N": 15497,
+      "class0": 4129,
+      "class1": 11368,
+      "flagged": 0,
+      "hard_bogus": 0
+    },
+    "validation flagged": {
+      "N": 893,
+      "class0": 713,
+      "class1": 180,
+      "flagged": 893,
+      "hard_bogus": 655
+    },
+    "old_test": {
+      "N": 15497,
+      "class0": 4129,
+      "class1": 11368,
+      "flagged": 0,
+      "hard_bogus": 0
+    }
+  },
+  "group_intersections": [
+    {
+      "a": "train B",
+      "b": "train A",
+      "overlap": 0
+    },
+    {
+      "a": "train B",
+      "b": "train D",
+      "overlap": 0
+    },
+    {
+      "a": "train B",
+      "b": "train C",
+      "overlap": 0
+    },
+    {
+      "a": "train B",
+      "b": "validation clean",
+      "overlap": 0
+    },
+    {
+      "a": "train B",
+      "b": "validation flagged",
+      "overlap": 0
+    },
+    {
+      "a": "train B",
+      "b": "old_test",
+      "overlap": 0
+    },
+    {
+      "a": "train A",
+      "b": "train D",
+      "overlap": 0
+    },
+    {
+      "a": "train A",
+      "b": "train C",
+      "overlap": 0
+    },
+    {
+      "a": "train A",
+      "b": "validation clean",
+      "overlap": 0
+    },
+    {
+      "a": "train A",
+      "b": "validation flagged",
+      "overlap": 0
+    },
+    {
+      "a": "train A",
+      "b": "old_test",
+      "overlap": 0
+    },
+    {
+      "a": "train D",
+      "b": "train C",
+      "overlap": 0
+    },
+    {
+      "a": "train D",
+      "b": "validation clean",
+      "overlap": 0
+    },
+    {
+      "a": "train D",
+      "b": "validation flagged",
+      "overlap": 0
+    },
+    {
+      "a": "train D",
+      "b": "old_test",
+      "overlap": 0
+    },
+    {
+      "a": "train C",
+      "b": "validation clean",
+      "overlap": 0
+    },
+    {
+      "a": "train C",
+      "b": "validation flagged",
+      "overlap": 0
+    },
+    {
+      "a": "train C",
+      "b": "old_test",
+      "overlap": 0
+    },
+    {
+      "a": "validation clean",
+      "b": "validation flagged",
+      "overlap": 0
+    },
+    {
+      "a": "validation clean",
+      "b": "old_test",
+      "overlap": 0
+    },
+    {
+      "a": "validation flagged",
+      "b": "old_test",
+      "overlap": 0
+    }
+  ],
+  "quality": {
+    "missing_columns": 23,
+    "rows_with_missing": 54759,
+    "rows_with_nan_or_inf": 0,
+    "total_null": 493320,
+    "total_nan": 0,
+    "total_inf": 0,
+    "original62_missing_columns": [
+      {
+        "column": "original::M_G_proxy",
+        "missing": 48347,
+        "fraction": 0.6168440123504044
+      },
+      {
+        "column": "original::stat::avg_double_to_single_step",
+        "missing": 10631,
+        "fraction": 0.13563755135369618
+      },
+      {
+        "column": "original::stat::std_double_to_single_step",
+        "missing": 10631,
+        "fraction": 0.13563755135369618
+      }
+    ],
+    "all_missing_columns": [],
+    "constant_columns": [
+      {
+        "column": "original::near_day",
+        "value": 0
+      },
+      {
+        "column": "original::stat::cad_probs_1",
+        "value": 0
+      }
+    ],
+    "missing_by_column": [
+      {
+        "column": "context::M_G_proxy",
+        "missing": 48347,
+        "fraction": 0.6168440123504044
+      },
+      {
+        "column": "original::M_G_proxy",
+        "missing": 48347,
+        "fraction": 0.6168440123504044
+      },
+      {
+        "column": "context::log_err_g",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "context::log_ng",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "context::mag_g",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "fourier::bands_min_explained",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "fourier::g_BIC_contrast",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "fourier::g_delta_chi2",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "fourier::g_detrended_power",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "fourier::g_empirical_F",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "fourier::g_fundamental_amp/error",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "fourier::g_harmonic_RMS/error",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "fourier::g_model_explained",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "fourier::g_trend_range/error",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "index::g_Fourier_explained",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "index::g_IQR/error",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "index::g_MAD/error",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "index::g_period_EAOV",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "index::g_period_ECE",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "index::g_period_ELS",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "index::g_r_period_agreement",
+        "missing": 19756,
+        "fraction": 0.25206052718875194
+      },
+      {
+        "column": "original::stat::avg_double_to_single_step",
+        "missing": 10631,
+        "fraction": 0.13563755135369618
+      },
+      {
+        "column": "original::stat::std_double_to_single_step",
+        "missing": 10631,
+        "fraction": 0.13563755135369618
+      }
+    ],
+    "train_numeric_checks": {
+      "n": {
+        "N": 46491,
+        "nonfinite": 0,
+        "nonpositive": 0,
+        "min": 50,
+        "median": 388,
+        "p99": 1033.0999999999985,
+        "max": 1194
+      },
+      "med_err": {
+        "N": 46491,
+        "nonfinite": 0,
+        "nonpositive": 0,
+        "min": 0.00717,
+        "median": 0.02412,
+        "p99": 0.1915355,
+        "max": 0.24973499999999998
+      },
+      "std_err_ratio": {
+        "N": 46491,
+        "nonfinite": 0,
+        "nonpositive": 0,
+        "min": 0.5025894616071479,
+        "median": 3.423072687465178,
+        "p99": 26.789175104750456,
+        "max": 142.68513581375598
+      }
+    }
+  },
+  "columns": {
+    "original::median": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 11.876035,
+      "max": 21.57945
+    },
+    "original::amplitude": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -1.5719300308809387,
+      "max": 0.6936764834344792
+    },
+    "original::std": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -2.0684933322249655,
+      "max": 0.490329461188343
+    },
+    "original::median_abs_dev": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -2.285586407712938,
+      "max": 0.5872293831129302
+    },
+    "original::iqr": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -1.9825075535227143,
+      "max": 0.7840857590209772
+    },
+    "original::period_ELS_ECE_EAOV": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -1.6812361907951763,
+      "max": 2.954044435644501
+    },
+    "original::significance_ELS_ECE_EAOV": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.24513406527534576,
+      "max": 3.5100693540788668
+    },
+    "original::med_err": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -2.1444808443322,
+      "max": -0.5893577140275591
+    },
+    "original::n": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 1.6989700043360187,
+      "max": 3.077731179652392
+    },
+    "original::total_time": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 2.163504141419473,
+      "max": 3.255074431308482
+    },
+    "original::std_err_ratio": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -0.2987866220185059,
+      "max": 2.294706377173015
+    },
+    "original::near_day": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 0
+    },
+    "original::BP_RP": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -3.511716,
+      "max": 7.910882000000001
+    },
+    "original::M_G_proxy": {
+      "N": 78378,
+      "null": 48347,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 30031,
+      "min": -2.975265470503519,
+      "max": 15.990249925104383
+    },
+    "original::stat::chi2red": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.237472519934783,
+      "max": 9.83399521893705
+    },
+    "original::stat::inv_vonneumannratio": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.025221346946366005,
+      "max": 9.003502187983164
+    },
+    "original::stat::stetson_j": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -7.717242553258363,
+      "max": 11.157703497482935
+    },
+    "original::stat::stetson_k": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.10903076908524319,
+      "max": 0.6834386998133924
+    },
+    "original::stat::welch_i": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -11.148589395738828,
+      "max": 15.783226477205497
+    },
+    "original::stat::wstd": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.008505822122240827,
+      "max": 1.6233424786543331
+    },
+    "original::stat::roms": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.3209972648209644,
+      "max": 4.705016028867378
+    },
+    "original::stat::norm_excess_var": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -4.928498110195423e-05,
+      "max": 0.13164295450104652
+    },
+    "original::stat::norm_peak_to_peak_amp": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.0010013758554993136,
+      "max": 0.25565625210239296
+    },
+    "original::stat::ad": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.08253809344531891,
+      "max": 5.76163907122246
+    },
+    "original::stat::sw": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.032337175012064484,
+      "max": 0.6925925247565051
+    },
+    "original::stat::skew": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -15.461412607207947,
+      "max": 13.305866876872424
+    },
+    "original::stat::smallkurt": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -1.26848835744415,
+      "max": 21.56507601761109
+    },
+    "original::stat::percent_beyond_1_std": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.0011514106050418684,
+      "max": 0.6858478780783338
+    },
+    "original::stat::percent_close_to_median": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.02614528010432229,
+      "max": 0.6926168172486538
+    },
+    "original::stat::flux_percentile_ratio_mid20": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.0007999785005848277,
+      "max": 0.46587453434543574
+    },
+    "original::stat::flux_percentile_ratio_mid80": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.007513416845567204,
+      "max": 0.687869212916982
+    },
+    "original::stat::cads_avg": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.8931131453095352,
+      "max": 3.581585091320519
+    },
+    "original::stat::cads_med": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.15469338955265524,
+      "max": 2.828374006268107
+    },
+    "original::stat::cads_std": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 1.0804973463210423,
+      "max": 4.678047963440555
+    },
+    "original::stat::med_double_to_single_step": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -1.1652016416677986,
+      "max": 0.7653937091604612
+    },
+    "original::stat::avg_double_to_single_step": {
+      "N": 78378,
+      "null": 10631,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 67747,
+      "min": -23.03488241029149,
+      "max": 23.312791605408414
+    },
+    "original::stat::std_double_to_single_step": {
+      "N": 78378,
+      "null": 10631,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 67747,
+      "min": 3.2135371931725243,
+      "max": 25.2979374518775
+    },
+    "original::stat::cad_probs_1": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 0
+    },
+    "original::stat::cad_probs_1000": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 0.4077933978677555
+    },
+    "original::stat::cad_probs_100000": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.6190392084062235,
+      "max": 0.6931471805599454
+    },
+    "original::stat::period_ELS": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.02061928781094634,
+      "max": 6.803049659510067
+    },
+    "original::stat::period_ECE": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.020619477572654445,
+      "max": 6.803049659510067
+    },
+    "original::stat::period_EAOV": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.0206194538524429,
+      "max": 6.803049659510067
+    },
+    "original::stat::significance_ELS": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 1.6370777299744688,
+      "max": 5.650841373270449
+    },
+    "original::stat::significance_ECE": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 1.6875419322329073,
+      "max": 4.839812738299388
+    },
+    "original::stat::significance_EAOV": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 2.0029650952326037,
+      "max": 6.7507346196291
+    },
+    "original::stat::f1_power_ELS_ECE_EAOV": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 0.6908808788139715
+    },
+    "original::stat::f1_amp_ELS_ECE_EAOV": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -1.1681591994231144,
+      "max": 1.652522751165945
+    },
+    "original::stat::f1_relamp1_ELS_ECE_EAOV": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -1.055618875657439,
+      "max": 1.2451505687511772
+    },
+    "original::stat::f1_relamp2_ELS_ECE_EAOV": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -1.2345754514271472,
+      "max": 1.0389321106087845
+    },
+    "original::stat::f1_relamp3_ELS_ECE_EAOV": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -0.9074769010790859,
+      "max": 1.2370772926990867
+    },
+    "original::stat::f1_relamp4_ELS_ECE_EAOV": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -1.1702128924046378,
+      "max": 1.0304175697109645
+    },
+    "original::stat::Gaia_EDR3__astrometric_excess_noise": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 5.49877823999909
+    },
+    "original::stat::Gaia_EDR3__phot_bp_rp_excess_factor": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.3442412084272816,
+      "max": 4.395770010353434
+    },
+    "original::noise::iqr_over_error": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -0.23234270744691415,
+      "max": 2.5884627440339787
+    },
+    "original::noise::amplitude_over_error": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.1821621051225244,
+      "max": 2.4980534519234547
+    },
+    "original::noise::epochs_per_year": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 1.028159983560287,
+      "max": 2.407686254948779
+    },
+    "original::shape::iqr_over_mad": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.17452856860456176,
+      "max": 1.2571075197421462
+    },
+    "original::shape::std_over_wstd": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -0.9611950184357776,
+      "max": 0.6938205006288551
+    },
+    "original::period::distance_ELS_ECE": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 4.635281612040975
+    },
+    "original::period::distance_ELS_EAOV": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 4.635236379088942
+    },
+    "original::period::distance_ECE_EAOV": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 4.633233040046844
+    },
+    "index::IQR/error": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.5856758176802662,
+      "max": 387.670490758445
+    },
+    "index::MAD/error": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.43408845396032947,
+      "max": 365.2837250478011
+    },
+    "index::chi2red": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.268040150485899,
+      "max": 18656.34570183512
+    },
+    "index::ROMS": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.37850181043934505,
+      "max": 109.50005612402182
+    },
+    "index::eta_catalog": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.025542096014658938,
+      "max": 8130.5122022572805
+    },
+    "index::Stetson_J_adj": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -5.54895495998091,
+      "max": 106.1716831625004
+    },
+    "index::Welch_I_adj": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -167.3849885373917,
+      "max": 15258.158485927812
+    },
+    "index::Stetson_K": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0.11519666339475339,
+      "max": 0.9806769888212081
+    },
+    "index::period_ELS": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 4.140126705169678,
+      "max": 283.53076171875
+    },
+    "index::period_ECE": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 4.40617561340332,
+      "max": 125.44567108154297
+    },
+    "index::period_EAOV": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 6.4109978675842285,
+      "max": 853.6864013671875
+    },
+    "index::Fourier_amp/error": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 244.36203386646548
+    },
+    "index::Fourier_explained": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 0.9954725287538515
+    },
+    "index::g_IQR/error": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 0.7417943107221067,
+      "max": 321.12619502868057
+    },
+    "index::g_MAD/error": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 0.5579059365156304,
+      "max": 241.3675634799235
+    },
+    "index::g_Fourier_explained": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 0,
+      "max": 0.9966958925089467
+    },
+    "index::g_period_ELS": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 4.53236198425293,
+      "max": 278.0714111328125
+    },
+    "index::g_period_ECE": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 4.668875694274902,
+      "max": 131.76907348632812
+    },
+    "index::g_period_EAOV": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 6.349318981170654,
+      "max": 868.7149047851562
+    },
+    "index::g_r_period_agreement": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": -0.9991340084196586,
+      "max": 4
+    },
+    "fourier::r_fundamental_amp/error": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 360.50479272639603
+    },
+    "fourier::r_harmonic_RMS/error": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 317.9348425743322
+    },
+    "fourier::r_trend_range/error": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 4.229989956572665e-06,
+      "max": 778.2215607865097
+    },
+    "fourier::r_delta_chi2": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 5977860.976424361
+    },
+    "fourier::r_model_explained": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 0.9954860598759095
+    },
+    "fourier::r_empirical_F": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 15192.482573183413
+    },
+    "fourier::r_detrended_power": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 0,
+      "max": 0.9954725287538515
+    },
+    "fourier::r_BIC_contrast": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -6.768246501383032,
+      "max": 5977790.178770308
+    },
+    "fourier::g_fundamental_amp/error": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 0,
+      "max": 259.1595452001579
+    },
+    "fourier::g_harmonic_RMS/error": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 0,
+      "max": 187.89524438123084
+    },
+    "fourier::g_trend_range/error": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 4.807370187576483e-06,
+      "max": 228.35382408764912
+    },
+    "fourier::g_delta_chi2": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 4.208607379041496e-06,
+      "max": 10401047.685624436
+    },
+    "fourier::g_model_explained": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 4.865645464011001e-09,
+      "max": 0.9966998000671886
+    },
+    "fourier::g_empirical_F": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 3.50813039662125e-06,
+      "max": 22850.996206057735
+    },
+    "fourier::g_detrended_power": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 0,
+      "max": 0.9966958925089467
+    },
+    "fourier::g_BIC_contrast": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": -6.714415131074247,
+      "max": 10400975.750178922
+    },
+    "fourier::bands_sum_gain": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 8.216923959025735e-06,
+      "max": 12813776.765606374
+    },
+    "fourier::bands_min_explained": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 0,
+      "max": 0.9948185367973096
+    },
+    "context::mag": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 11.876035,
+      "max": 21.57945
+    },
+    "context::log_n": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 3.9318256327243257,
+      "max": 7.087573705557973
+    },
+    "context::log_err": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -4.9378496243706085,
+      "max": -1.3570462867609054
+    },
+    "context::log_cadence": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": 2.4570121075795783,
+      "max": 5.547806083773117
+    },
+    "context::mag_g": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 12.27695,
+      "max": 21.68292
+    },
+    "context::log_ng": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": 3.9512437185814275,
+      "max": 7.1180162044653335
+    },
+    "context::log_err_g": {
+      "N": 78378,
+      "null": 19756,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 58622,
+      "min": -5.493116444853103,
+      "max": -1.311409547928175
+    },
+    "context::BP_RP": {
+      "N": 78378,
+      "null": 0,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 78378,
+      "min": -3.511716,
+      "max": 7.910882000000001
+    },
+    "context::M_G_proxy": {
+      "N": 78378,
+      "null": 48347,
+      "nan": 0,
+      "infinite": 0,
+      "finite": 30031,
+      "min": -2.975265470503519,
+      "max": 15.990249925104383
+    }
+  }
+}

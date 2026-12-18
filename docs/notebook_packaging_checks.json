@@ -1,0 +1,37 @@
+{
+  "schema_validation": "nbformat.validate passed",
+  "compiled_code_cells": 112,
+  "cells_preserved": 169,
+  "outputs_and_cell_metadata_preserved": true,
+  "original_cell_79_defines_ou_final_specs_in_saved_mode": true,
+  "changed_source_cells_zero_based": [
+    1,
+    5,
+    6,
+    7,
+    8
+  ],
+  "original_roundtrip_sha256": "1ee58c4ff158359a36ecf0877294740b141b3032726be829bc2aaeb125036840",
+  "input_members_verified": 254,
+  "idempotent_second_restore": true,
+  "restore_outputs": [
+    "Исходный notebook восстановлен побайтно, SHA-256 совпадает.\nZIP проверен. Входных файлов 254, записано заново 254.\nГотово. Обучение и код notebook не запускались.",
+    "Исходный notebook уже восстановлен, SHA-256 совпадает.\nZIP проверен. Входных файлов 254, записано заново 0.\nГотово. Обучение и код notebook не запускались."
+  ],
+  "bootstrap_cells_executed_zero_based": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "bootstrap_discovered_root_from_notebooks_subdirectory": true,
+  "bootstrap_extracted_files": 254,
+  "cell_source_mapping_preserved": true,
+  "cell_source_entries": 6,
+  "unsafe_paths_rejected": true,
+  "existing_mismatched_files_preserved": true,
+  "model_training_executed": false,
+  "scientific_cells_executed": false,
+  "parts_under_20_MiB": true,
+  "validation_python_version": "3.13.13"
+}
