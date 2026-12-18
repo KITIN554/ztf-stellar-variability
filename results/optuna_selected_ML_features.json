@@ -1,0 +1,113 @@
+[
+  {
+    "Feature": "original::stat::f1_power_ELS_ECE_EAOV"
+  },
+  {
+    "Feature": "original::stat::significance_ELS"
+  },
+  {
+    "Feature": "original::significance_ELS_ECE_EAOV"
+  },
+  {
+    "Feature": "original::stat::significance_ECE"
+  },
+  {
+    "Feature": "original::stat::cads_std"
+  },
+  {
+    "Feature": "original::median"
+  },
+  {
+    "Feature": "original::stat::significance_EAOV"
+  },
+  {
+    "Feature": "original::stat::cad_probs_1000"
+  },
+  {
+    "Feature": "original::stat::cads_avg"
+  },
+  {
+    "Feature": "original::noise::epochs_per_year"
+  },
+  {
+    "Feature": "original::stat::cad_probs_100000"
+  },
+  {
+    "Feature": "original::stat::period_ELS"
+  },
+  {
+    "Feature": "original::iqr"
+  },
+  {
+    "Feature": "original::std"
+  },
+  {
+    "Feature": "original::period_ELS_ECE_EAOV"
+  },
+  {
+    "Feature": "original::BP_RP"
+  },
+  {
+    "Feature": "original::amplitude"
+  },
+  {
+    "Feature": "original::median_abs_dev"
+  },
+  {
+    "Feature": "original::stat::period_EAOV"
+  },
+  {
+    "Feature": "original::stat::cads_med"
+  },
+  {
+    "Feature": "original::stat::std_double_to_single_step"
+  },
+  {
+    "Feature": "original::stat::med_double_to_single_step"
+  },
+  {
+    "Feature": "original::M_G_proxy"
+  },
+  {
+    "Feature": "original::stat::avg_double_to_single_step"
+  },
+  {
+    "Feature": "original::stat::Gaia_EDR3__astrometric_excess_noise"
+  },
+  {
+    "Feature": "original::stat::period_ECE"
+  },
+  {
+    "Feature": "original::stat::Gaia_EDR3__phot_bp_rp_excess_factor"
+  },
+  {
+    "Feature": "original::period::distance_ELS_EAOV"
+  },
+  {
+    "Feature": "original::period::distance_ECE_EAOV"
+  },
+  {
+    "Feature": "original::period::distance_ELS_ECE"
+  },
+  {
+    "Feature": "original::stat::f1_amp_ELS_ECE_EAOV"
+  },
+  {
+    "Feature": "original::stat::f1_relamp1_ELS_ECE_EAOV"
+  },
+  {
+    "Feature": "original::stat::f1_relamp2_ELS_ECE_EAOV"
+  },
+  {
+    "Feature": "original::stat::f1_relamp3_ELS_ECE_EAOV"
+  },
+  {
+    "Feature": "original::stat::f1_relamp4_ELS_ECE_EAOV"
+  },
+  {
+    "Feature": "original::near_day"
+  },
+  {
+    "Feature": "original::stat::cad_probs_1"
+  }
+]

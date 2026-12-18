@@ -1,0 +1,46 @@
+[
+  {
+    "Best CV BA": 0.9855010173511686,
+    "Best trial": 13.0,
+    "Chosen CV BA": 0.9855010173511686,
+    "Chosen trial": 13.0,
+    "Completed": 22.0,
+    "Mean selected features": 109.0,
+    "Mode": "hyperparameters",
+    "One-SE tolerance": 0.0005868798906692426,
+    "Pruned": 2.0
+  },
+  {
+    "Best CV BA": 0.9852919885374153,
+    "Best trial": 15.0,
+    "Chosen CV BA": 0.9852919885374153,
+    "Chosen trial": 15.0,
+    "Completed": 21.0,
+    "Mean selected features": 56.0,
+    "Mode": "features",
+    "One-SE tolerance": 0.000603060948993557,
+    "Pruned": 3.0
+  },
+  {
+    "Best CV BA": 0.9851489772561637,
+    "Best trial": 40.0,
+    "Chosen CV BA": 0.98447100301445,
+    "Chosen trial": 18.0,
+    "Completed": 40.0,
+    "Mean selected features": 37.0,
+    "Mode": "joint",
+    "One-SE tolerance": 0.0008423304692530774,
+    "Pruned": 8.0
+  },
+  {
+    "Best CV BA": 0.9509051391308111,
+    "Best trial": 58.0,
+    "Chosen CV BA": 0.9509051391308111,
+    "Chosen trial": 58.0,
+    "Completed": 71.0,
+    "Mean selected features": 4.0,
+    "Mode": "statistics",
+    "One-SE tolerance": 0.002417812022734837,
+    "Pruned": 25.0
+  }
+]

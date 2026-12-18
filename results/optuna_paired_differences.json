@@ -1,0 +1,122 @@
+[
+  {
+    "95% hi": -0.00014278985263942997,
+    "95% lo": -0.0023213793580668753,
+    "After": "Optuna joint",
+    "Before": "Fixed ET 62",
+    "Delta BA": -0.0012206724581916514,
+    "Familywise hi": 0.00014393310459701373,
+    "Familywise lo": -0.0025910519360323445,
+    "Split": "Clean validation"
+  },
+  {
+    "95% hi": 0.0005746173948738678,
+    "95% lo": -0.0021106247344395875,
+    "After": "Optuna joint",
+    "Before": "Fixed ET 109",
+    "Delta BA": -0.0008008569175409032,
+    "Familywise hi": 0.0009601612084858663,
+    "Familywise lo": -0.0024576947109611917,
+    "Split": "Clean validation"
+  },
+  {
+    "95% hi": 0.03888208669212751,
+    "95% lo": 0.03117659566123073,
+    "After": "Optuna joint",
+    "Before": "Optuna statistical composite",
+    "Delta BA": 0.03501876882570869,
+    "Familywise hi": 0.04002706990547115,
+    "Familywise lo": 0.030170614962178575,
+    "Split": "Clean validation"
+  },
+  {
+    "95% hi": 0.004116811152267591,
+    "95% lo": -0.0009555309448505264,
+    "After": "Optuna statistical composite",
+    "Before": "Fixed IQR/error",
+    "Delta BA": 0.0015754880133294494,
+    "Familywise hi": 0.0047339684784583535,
+    "Familywise lo": -0.001715642035066671,
+    "Split": "Clean validation"
+  },
+  {
+    "95% hi": 0.0761921458625526,
+    "95% lo": 0.033660589060308554,
+    "After": "Optuna joint",
+    "Before": "Fixed ET 62",
+    "Delta BA": 0.05456210067009506,
+    "Familywise hi": 0.08239476196041766,
+    "Familywise lo": 0.028751753155680224,
+    "Split": "Flagged validation"
+  },
+  {
+    "95% hi": 0.08334112513635655,
+    "95% lo": 0.04490805672432601,
+    "After": "Optuna joint",
+    "Before": "Fixed ET 109",
+    "Delta BA": 0.06378759544958704,
+    "Familywise hi": 0.08920993552283019,
+    "Familywise lo": 0.03906617675705158,
+    "Split": "Flagged validation"
+  },
+  {
+    "95% hi": 0.20598020882032103,
+    "95% lo": 0.15379392628954341,
+    "After": "Optuna joint",
+    "Before": "Optuna statistical composite",
+    "Delta BA": 0.17949587034439768,
+    "Familywise hi": 0.21369443470469068,
+    "Familywise lo": 0.1459716378369955,
+    "Split": "Flagged validation"
+  },
+  {
+    "95% hi": -0.00785024154589372,
+    "95% lo": -0.03921614461586411,
+    "After": "Optuna statistical composite",
+    "Before": "Fixed IQR/error",
+    "Delta BA": -0.023842917251051893,
+    "Familywise hi": -0.0029821421614461482,
+    "Familywise lo": -0.044043166588748635,
+    "Split": "Flagged validation"
+  },
+  {
+    "95% hi": -7.654701669879664e-05,
+    "95% lo": -0.0024864571646047613,
+    "After": "Optuna joint",
+    "Before": "Fixed ET 62",
+    "Delta BA": -0.0012760747729495753,
+    "Familywise hi": 0.00023739448474164617,
+    "Familywise lo": -0.0028660910473395896,
+    "Split": "Old test (repeated)"
+  },
+  {
+    "95% hi": 0.00034326852395195136,
+    "95% lo": -0.002374537511574727,
+    "After": "Optuna joint",
+    "Before": "Fixed ET 109",
+    "Delta BA": -0.0010321916742411217,
+    "Familywise hi": 0.0007065526121088899,
+    "Familywise lo": -0.0027655764843602065,
+    "Split": "Old test (repeated)"
+  },
+  {
+    "95% hi": 0.04013510814753407,
+    "95% lo": 0.032301527359049946,
+    "After": "Optuna joint",
+    "Before": "Optuna statistical composite",
+    "Delta BA": 0.03613089492985626,
+    "Familywise hi": 0.04128370074019452,
+    "Familywise lo": 0.031232541040641458,
+    "Split": "Old test (repeated)"
+  },
+  {
+    "95% hi": 0.0013550078920336389,
+    "95% lo": -0.004070850452907798,
+    "After": "Optuna statistical composite",
+    "Before": "Fixed IQR/error",
+    "Delta BA": -0.0013416393273304687,
+    "Familywise hi": 0.002109052197097514,
+    "Familywise lo": -0.004769928053367394,
+    "Split": "Old test (repeated)"
+  }
+]
