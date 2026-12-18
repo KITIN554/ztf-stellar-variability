@@ -1,0 +1,12 @@
+{
+  "name": "ztf-stellar-variability-audit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "audit:data": "node scripts/audit_data.mjs"
+  },
+  "dependencies": {
+    "hyparquet": "1.26.2"
+  }
+}

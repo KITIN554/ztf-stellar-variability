@@ -1,0 +1,15 @@
+# Large files reconstructed from the checked archive parts.
+/originals/
+/data/inputs.zip
+/data/inputs/
+
+# Local notebook runs and Python caches.
+/ZTF_unified_comparison_files/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+node_modules/
+/results/data_quality_rerun.json

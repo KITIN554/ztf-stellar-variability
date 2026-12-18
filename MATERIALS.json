@@ -1,0 +1,180 @@
+{
+  "project": "ztf-stellar-variability",
+  "files": [
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 1154,
+      "sha256": "e3a3145c2645b2bec38c27104cf2cfe7a38f6d46edd1426b8abc229f3264eb11"
+    },
+    {
+      "path": "README.md",
+      "bytes": 15359,
+      "sha256": "3f65b65a10ac5ce327056caaa559f6e910d408a7f87dc700bbed0a8101fcd040"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 280,
+      "sha256": "68bd2565a1a49205aa1269b5eda074c85730d1340bc3963514e3f19fa20f1692"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 572,
+      "sha256": "25a55061f73189281d1b789bd8befed950f65eaab047016bfece9f0992e867dc"
+    },
+    {
+      "path": "package.json",
+      "bytes": 226,
+      "sha256": "e7c7d1ff126e7430e282c3d6a8c0ae82dc7cd42d843fda0ac0e831caea42691d"
+    },
+    {
+      "path": "docs/data_quality.json",
+      "bytes": 29871,
+      "sha256": "2af7c0b35e0179c6ec5beda607994c6717019ad4b544bc6c0725cec4e2559f24"
+    },
+    {
+      "path": "docs/notebook_packaging_checks.json",
+      "bytes": 1505,
+      "sha256": "fbc03839bacaa2336db15d479f281d7c8dbac9af9a4cb2e2729efb866438afed"
+    },
+    {
+      "path": "docs/notebook_packaging.md",
+      "bytes": 11137,
+      "sha256": "1523d56f5b1f9928f04bf27fcd1a264bfd83efd819f8055531991c159fe1af1a"
+    },
+    {
+      "path": "docs/methodology.md",
+      "bytes": 41219,
+      "sha256": "3d343231ca7b3d5eac6f48c351890e0fc381779ffb25d9278f11824bf63eeb0d"
+    },
+    {
+      "path": "results/optuna_search_summary.json",
+      "bytes": 1145,
+      "sha256": "e239e2f05457dcdcd7038edfda284942d52ad4b929d9c6104dda002c20073d90"
+    },
+    {
+      "path": "results/optuna_selected_statistical_features.json",
+      "bytes": 177,
+      "sha256": "fcdfd16299f33379b89902381dfb94c70d091a655d4596c290b5e6c92907a77f"
+    },
+    {
+      "path": "results/optuna_evaluation.json",
+      "bytes": 33890,
+      "sha256": "9317636cdf06bc48b655e4b8ba9b13a711b834ee566b192b9e09ad96085bbe95"
+    },
+    {
+      "path": "results/optuna_paired_differences.json",
+      "bytes": 3705,
+      "sha256": "21f6dcf6a9e088a28fc4c6c6fe37913f5a50feede0b5083621f2b6d06729400d"
+    },
+    {
+      "path": "results/optuna_nested_summary.json",
+      "bytes": 2705,
+      "sha256": "b3f20dcacfdf742d9f2a6eb246e9e057d24ade2976e1bae347fcad6627235be7"
+    },
+    {
+      "path": "results/optuna_selected_ML_features.json",
+      "bytes": 2128,
+      "sha256": "ca3c35de2308ef435065fc84ead34936ecd46cc906187bc7c078f5c4992daaa8"
+    },
+    {
+      "path": "scripts/audit_data.mjs",
+      "bytes": 4765,
+      "sha256": "5fb9bb48dca7ecfe96cb33f82781393604b3955bf6c6c68c58c1a17d96fea396"
+    },
+    {
+      "path": "scripts/restore_materials.py",
+      "bytes": 9132,
+      "sha256": "842fcf09f2a6641198cab34ddd8ef8e308f9db7ef0695254b8a043b951dda547"
+    },
+    {
+      "path": "defense/speech_10min.pdf",
+      "bytes": 214807,
+      "sha256": "1c04ca2013a84ed205fbc9c1418987323bc944680d5a2b093fb0efe69af3139c"
+    },
+    {
+      "path": "defense/speech_10min.docx",
+      "bytes": 48273,
+      "sha256": "3bf37ac97b066859ce3fafda280501399a9941036d2a42235e9e2ce81a6207f6"
+    },
+    {
+      "path": "defense/speech_10min.md",
+      "bytes": 25096,
+      "sha256": "422bad92328976e5479316499ddb0853c4ff72f835f9843f9d2abeecafac8cba"
+    },
+    {
+      "path": "data/feature_columns.json",
+      "bytes": 6205,
+      "sha256": "e52287e67a9101913151b9e1f3a45ad294b0ec8bdbf390b04816481e200e0324"
+    },
+    {
+      "path": "notebooks/02_anomalies.ipynb",
+      "bytes": 388315,
+      "sha256": "14a1d57c5d87e80fb5fd04e9a0ffe8ec08b4cfcc1c0f11ca49400861d7a15dc1"
+    },
+    {
+      "path": "notebooks/01_eda.ipynb",
+      "bytes": 1798870,
+      "sha256": "5ec7ffe2882e6029c4e2584d8430aa1266acc8591b18ee4b49d866d4a881ea51"
+    },
+    {
+      "path": "notebooks/03_classification.ipynb",
+      "bytes": 845653,
+      "sha256": "a71dda2efcf548ac79118ef687fcbfe9d392c4af4a9ba620d7247b026174825e"
+    },
+    {
+      "path": "presentation/ztf_mlsd.pdf",
+      "bytes": 3417722,
+      "sha256": "95fd52a9d9784e5bfbfb276afdf0e4b82206a0bf9b0f2ea0fc7e1ea69d79c1c0"
+    },
+    {
+      "path": "reports/anomalies_report.pdf",
+      "bytes": 97226,
+      "sha256": "7f4d476e579b96734b820bf81f1129e970908fd854ca7194c7f0920b2717a11a"
+    },
+    {
+      "path": "reports/stellar_variability_review.pdf",
+      "bytes": 137225,
+      "sha256": "a89155e7320775f990cb7d4042a6f3e09ffb8c86cb570b9391c1d54256c0ac82"
+    },
+    {
+      "path": "archives/classification/original_classification.ipynb.gz.part004",
+      "bytes": 19922944,
+      "sha256": "ae415358c8ab2ed7cf1a24dfa412e7aac188103c03bbd1f02bb16736470980bc"
+    },
+    {
+      "path": "archives/classification/original_classification.ipynb.gz.part003",
+      "bytes": 19922944,
+      "sha256": "12686fcf8791405483fa442c55db5421af0b5b874164250cd4956ece566e4b31"
+    },
+    {
+      "path": "archives/classification/original_classification.ipynb.gz.part002",
+      "bytes": 19922944,
+      "sha256": "4c956e25b507f37f201069fdc94dc54a4dc553641a765a103c4f08270d7ab06d"
+    },
+    {
+      "path": "archives/classification/original_classification.ipynb.gz.part005",
+      "bytes": 19922944,
+      "sha256": "df779fd6e38dc715764b74ef51954bf1303fbbaa8af58a88d81fb8010bf92f6c"
+    },
+    {
+      "path": "archives/classification/manifest.json",
+      "bytes": 2192,
+      "sha256": "ccd30d811b638211a0531837ecae3f350529d82966a945579a3559ce0637c99a"
+    },
+    {
+      "path": "archives/classification/original_classification.ipynb.gz.part006",
+      "bytes": 4141951,
+      "sha256": "b247f2d77902d32e7c1f99f2cf09a5012a67d1c803d85e8983c757a0ae6cea3f"
+    },
+    {
+      "path": "archives/classification/original_classification.ipynb.gz.part001",
+      "bytes": 19922944,
+      "sha256": "47174e41e7d37c813560b5eb8c2dd9f8fd540cafbb70ec3e92c85aa681756f69"
+    }
+  ],
+  "original_sources": {
+    "eda": "https://colab.research.google.com/drive/1Z3zre4_f0AcQpsKWKXuZxYSJz3O3pesP",
+    "anomalies": "https://colab.research.google.com/drive/1uSCTwAbY_XG74ApKvCOTr2SiJJY0ayWQ"
+  },
+  "training_repeated": false
+}
